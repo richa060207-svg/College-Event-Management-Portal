@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAU Portal | Sign in</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body data-page="home">
+  <main class="auth-layout">
+    <section class="auth-panel">
+      <div class="brand-row">
+        <a class="brand" href="dashboard.html">
+          <span class="brand-mark">SAU</span>
+          <span>
+            <strong>South Asian University</strong>
+            <small>Student Affairs Portal</small>
+          </span>
+        </a>
+      </div>
+
+      <div class="auth-grid">
+        <form class="panel form-panel" id="loginForm">
+          <div class="section-title">
+            <p class="eyebrow">Portal Access</p>
+            <h1>Sign in</h1>
+          </div>
+
+          <label>
+            Email
+            <input type="email" name="email" value="admin@sau.ac.in" required>
+          </label>
+
+          <label>
+            Role
+            <select name="role">
+              <option value="admin">Administration</option>
+              <option value="student">Student</option>
+            </select>
+          </label>
+
+          <button class="btn primary" type="submit">Open Dashboard</button>
+          <p class="fine-print">Demo admin account: admin@sau.ac.in</p>
+        </form>
+
+        <form class="panel form-panel" id="registerForm">
+          <div class="section-title">
+            <p class="eyebrow">Student Registration</p>
+            <h2>Create account</h2>
+          </div>
+
+          <div class="form-grid two">
+            <label>
+              Full name
+              <input type="text" name="name" required>
+            </label>
+
+            <label>
+              Student ID
+              <input type="text" name="studentId" placeholder="SAU26-000" required>
+            </label>
+          </div>
+
+          <label>
+            Email
+            <input type="email" name="email" required>
+          </label>
+
+          <label>
+            Club interest
+            <select name="clubId" id="registrationClub"></select>
+          </label>
+
+          <input type="hidden" name="role" value="student">
+          <button class="btn secondary" type="submit">Submit Registration</button>
+        </form>
+      </div>
+
+      <p class="form-message" id="authMessage" role="status"></p>
+    </section>
+  </main>
+</body>
+</html>

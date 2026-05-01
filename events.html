@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAU Portal | Events</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body data-page="events">
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="dashboard.html">
+        <span class="brand-mark">SAU</span>
+        <span>
+          <strong>South Asian University</strong>
+          <small>Student Affairs Portal</small>
+        </span>
+      </a>
+      <nav class="mainnav" aria-label="Main navigation">
+        <a href="dashboard.html" data-nav="dashboard">Dashboard</a>
+        <a href="events.html" data-nav="events">Events</a>
+        <a href="clubs.html" data-nav="clubs">Clubs</a>
+        <a href="budget.html" data-nav="budget">Budget</a>
+        <a href="analytics.html" data-nav="analytics">Analytics</a>
+        <a href="admin.html" data-nav="admin">Admin</a>
+      </nav>
+      <span class="session-chip" id="sessionChip">Guest</span>
+    </header>
+
+    <main class="workspace">
+      <section class="page-header">
+        <div>
+          <p class="eyebrow">Event Management</p>
+          <h1>Events, proposals and registration</h1>
+        </div>
+      </section>
+
+      <section class="content-grid two-column">
+        <form class="panel form-panel" id="proposalForm">
+          <div class="section-title">
+            <p class="eyebrow">Club Proposal</p>
+            <h2>Request event approval</h2>
+          </div>
+
+          <div class="form-grid two">
+            <label>
+              Club
+              <select name="clubId" id="proposalClub" required></select>
+            </label>
+            <label>
+              Event type
+              <input type="text" name="type" placeholder="Workshop" required>
+            </label>
+          </div>
+
+          <label>
+            Event title
+            <input type="text" name="title" placeholder="SAU Research Forum" required>
+          </label>
+
+          <div class="form-grid two">
+            <label>
+              Event date
+              <input type="date" name="date" required>
+            </label>
+            <label>
+              Venue
+              <input type="text" name="venue" placeholder="Seminar Hall 1" required>
+            </label>
+          </div>
+
+          <div class="form-grid two">
+            <label>
+              Expected participants
+              <input type="number" min="1" name="expectedParticipants" value="80">
+            </label>
+            <label>
+              Amount requested from admin
+              <input type="number" min="0" name="requestedAmount" value="50000" required>
+            </label>
+          </div>
+
+          <div class="form-grid two">
+            <label>
+              Registration mode
+              <select name="registrationMode">
+                <option value="Open">Open</option>
+                <option value="Team registration">Team registration</option>
+                <option value="Invite only">Invite only</option>
+                <option value="Volunteer registration">Volunteer registration</option>
+              </select>
+            </label>
+            <label>
+              Registration link
+              <input type="url" name="registrationUrl" placeholder="https://forms.gle/...">
+            </label>
+          </div>
+
+          <label>
+            Proposal note
+            <textarea name="proposalNote" rows="4" placeholder="Budget heads, vendor details, expected audience"></textarea>
+          </label>
+
+          <button class="btn primary" type="submit">Send Proposal</button>
+          <p class="form-message" id="proposalMessage" role="status"></p>
+        </form>
+
+        <form class="panel form-panel" id="eventRegistrationForm">
+          <div class="section-title">
+            <p class="eyebrow">Event Registration</p>
+            <h2>Register student</h2>
+          </div>
+
+          <label>
+            Approved event
+            <select name="eventId" id="registrationEvent" required></select>
+          </label>
+
+          <label>
+            Student name
+            <input type="text" name="name" required>
+          </label>
+
+          <div class="form-grid two">
+            <label>
+              Email
+              <input type="email" name="email" required>
+            </label>
+            <label>
+              Student ID
+              <input type="text" name="studentId" required>
+            </label>
+          </div>
+
+          <button class="btn secondary" type="submit">Register</button>
+          <p class="form-message" id="registrationMessage" role="status"></p>
+        </form>
+      </section>
+
+      <section class="content-grid two-column">
+        <div class="panel">
+          <div class="section-title">
+            <p class="eyebrow">Calendar</p>
+            <h2>Upcoming approved events</h2>
+          </div>
+          <div class="event-list" id="upcomingEvents"></div>
+        </div>
+
+        <div class="panel">
+          <div class="section-title">
+            <p class="eyebrow">Proposal Ledger</p>
+            <h2>All event requests</h2>
+          </div>
+          <div class="event-list" id="proposalLedger"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

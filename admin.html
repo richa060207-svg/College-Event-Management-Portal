@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAU Portal | Administration</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body data-page="admin">
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="dashboard.html">
+        <span class="brand-mark">SAU</span>
+        <span>
+          <strong>South Asian University</strong>
+          <small>Student Affairs Portal</small>
+        </span>
+      </a>
+      <nav class="mainnav" aria-label="Main navigation">
+        <a href="dashboard.html" data-nav="dashboard">Dashboard</a>
+        <a href="events.html" data-nav="events">Events</a>
+        <a href="clubs.html" data-nav="clubs">Clubs</a>
+        <a href="budget.html" data-nav="budget">Budget</a>
+        <a href="analytics.html" data-nav="analytics">Analytics</a>
+        <a href="admin.html" data-nav="admin">Admin</a>
+      </nav>
+      <span class="session-chip" id="sessionChip">Guest</span>
+    </header>
+
+    <main class="workspace">
+      <section class="page-header">
+        <div>
+          <p class="eyebrow">Admin Phase</p>
+          <h1>Approve proposals and event payments</h1>
+        </div>
+      </section>
+
+      <section class="metrics-grid">
+        <article class="metric">
+          <span>Pending proposals</span>
+          <strong id="adminPendingCount">0</strong>
+        </article>
+        <article class="metric">
+          <span>Payment queue</span>
+          <strong id="adminPaymentCount">0</strong>
+        </article>
+        <article class="metric">
+          <span>Pending amount</span>
+          <strong id="adminPendingAmount">INR 0</strong>
+        </article>
+        <article class="metric">
+          <span>Approved payments</span>
+          <strong id="adminSpentAmount">INR 0</strong>
+        </article>
+      </section>
+
+      <section class="content-grid two-column">
+        <div class="panel">
+          <div class="section-title">
+            <p class="eyebrow">Event Approval</p>
+            <h2>Proposal queue</h2>
+          </div>
+          <div class="admin-list" id="proposalQueue"></div>
+        </div>
+
+        <div class="panel">
+          <div class="section-title">
+            <p class="eyebrow">Administration Payment</p>
+            <h2>Payment queue</h2>
+          </div>
+          <div class="admin-list" id="paymentQueue"></div>
+        </div>
+      </section>
+
+      <p class="form-message" id="adminMessage" role="status"></p>
+    </main>
+  </div>
+</body>
+</html>

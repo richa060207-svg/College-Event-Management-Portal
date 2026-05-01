@@ -1,0 +1,18 @@
+{
+  "name": "sau-portal",
+  "version": "1.0.0",
+  "description": "South Asian University club, event, budget and administration portal.",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node backend/server.js"
+  },
+  "keywords": [
+    "sau",
+    "clubs",
+    "events",
+    "budget"
+  ],
+  "author": "",
+  "license": "MIT"
+}

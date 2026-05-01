@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAU Portal | Budget</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body data-page="budget">
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="dashboard.html">
+        <span class="brand-mark">SAU</span>
+        <span>
+          <strong>South Asian University</strong>
+          <small>Student Affairs Portal</small>
+        </span>
+      </a>
+      <nav class="mainnav" aria-label="Main navigation">
+        <a href="dashboard.html" data-nav="dashboard">Dashboard</a>
+        <a href="events.html" data-nav="events">Events</a>
+        <a href="clubs.html" data-nav="clubs">Clubs</a>
+        <a href="budget.html" data-nav="budget">Budget</a>
+        <a href="analytics.html" data-nav="analytics">Analytics</a>
+        <a href="admin.html" data-nav="admin">Admin</a>
+      </nav>
+      <span class="session-chip" id="sessionChip">Guest</span>
+    </header>
+
+    <main class="workspace">
+      <section class="page-header">
+        <div>
+          <p class="eyebrow">Budget Tracing</p>
+          <h1>Assigned, requested and approved amounts</h1>
+        </div>
+      </section>
+
+      <section class="metrics-grid">
+        <article class="metric">
+          <span>Total assigned budget</span>
+          <strong id="budgetTotal">INR 0</strong>
+        </article>
+        <article class="metric">
+          <span>Payments approved</span>
+          <strong id="budgetSpent">INR 0</strong>
+        </article>
+        <article class="metric">
+          <span>Pending requests</span>
+          <strong id="budgetPending">INR 0</strong>
+        </article>
+        <article class="metric">
+          <span>Available balance</span>
+          <strong id="budgetAvailable">INR 0</strong>
+        </article>
+      </section>
+
+      <section class="panel">
+        <div class="section-title">
+          <p class="eyebrow">Allocation Register</p>
+          <h2>Club budget tracing</h2>
+        </div>
+        <div class="budget-list" id="budgetList"></div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

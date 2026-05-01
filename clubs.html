@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAU Portal | Clubs</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body data-page="clubs">
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="dashboard.html">
+        <span class="brand-mark">SAU</span>
+        <span>
+          <strong>South Asian University</strong>
+          <small>Student Affairs Portal</small>
+        </span>
+      </a>
+      <nav class="mainnav" aria-label="Main navigation">
+        <a href="dashboard.html" data-nav="dashboard">Dashboard</a>
+        <a href="events.html" data-nav="events">Events</a>
+        <a href="clubs.html" data-nav="clubs">Clubs</a>
+        <a href="budget.html" data-nav="budget">Budget</a>
+        <a href="analytics.html" data-nav="analytics">Analytics</a>
+        <a href="admin.html" data-nav="admin">Admin</a>
+      </nav>
+      <span class="session-chip" id="sessionChip">Guest</span>
+    </header>
+
+    <main class="workspace">
+      <section class="page-header">
+        <div>
+          <p class="eyebrow">Club Discovery</p>
+          <h1>Existing clubs and heads</h1>
+        </div>
+        <a class="btn secondary" href="events.html">Create Event</a>
+      </section>
+
+      <section class="club-grid" id="clubGrid"></section>
+    </main>
+  </div>
+</body>
+</html>
